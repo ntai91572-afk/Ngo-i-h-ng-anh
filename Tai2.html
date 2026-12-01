@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nhóm 4 anh tài</title>
+  <style>
+    body {
+        background: linear-gradient(135deg, #38003c 0%, #240027 60%, #e90052 150%) !important;
+        min-height: 100vh;
+        color: #ffffff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        position: relative;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 20px;
+    }
+    .shape-cyan {
+        position: fixed;
+        top: -100px;
+        right: -100px;
+        width: 350px;
+        height: 350px;
+        background: #04f5ff;
+        border-radius: 50%;
+        filter: blur(80px);
+        opacity: 0.4;
+        z-index: -1;
+    }
+    .shape-green {
+        position: fixed;
+        bottom: -120px;
+        left: -100px;
+        width: 400px;
+        height: 400px;
+        background: #00ff85;
+        border-radius: 50%;
+        filter: blur(90px);
+        opacity: 0.3;
+        z-index: -1;
+    }
+    .club-list {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+    .club-list h2 {
+      color: #ff4d4d;
+      text-transform: uppercase;
+      margin-top: 30px;
+    }
+    .club-list h3 {
+      color: #e6b800;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 10px 0;
+    }
+    .club-list h3 img {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+    }
+    .bxh-container {
+        width: 100%;
+        max-width: 900px;
+        margin: 40px auto 20px;
+        background: rgba(255, 255, 255, 0.96);
+        border-radius: 10px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+        overflow: hidden;
+        color: #333;
+    }
+    .bxh-header {
+        background-color: #37003c;
+        color: #ffffff;
+        padding: 18px;
+        text-align: center;
+        border-bottom: 3px solid #00ff85;
+    }
+    .bxh-header h2 {
+        margin: 0;
+        font-size: 22px;
+        text-transform: uppercase;
+        color: #ffffff;
+    }
+    .bxh-header p {
+        margin: 5px 0 0;
+        font-size: 14px;
+        color: #00ff85;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+    }
+    th {
+        background-color: #f1f3f5;
+        color: #37003c;
+        font-weight: 700;
+        padding: 12px 8px;
+        border-bottom: 2px solid #dee2e6;
+        font-size: 14px;
+    }
+    td {
+        padding: 10px 8px;
+        border-bottom: 1px solid #eee;
+        font-size: 15px;
+    }
+    tr:hover {
+        background-color: #f8f9fa;
+    }
+    .team-name {
+        text-align: left;
+        font-weight: 600;
+        padding-left: 15px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    .team-logo {
+        width: 26px;
+        height: 26px;
+        object-fit: contain;
+    }
+    .points {
+        font-weight: bold;
+        color: #37003c;
+        font-size: 16px;
+    }
+    .ucl { border-left: 5px solid #1a73e8; }
+    .uel { border-left: 5px solid #ff6d00; }
+    .uecl { border-left: 5px solid #00bfa5; }
+    .legend {
+        padding: 12px 20px;
+        background-color: #fafafa;
+        font-size: 13px;
+        color: #555;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        border-top: 1px solid #eee;
+    }
+    .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .box {
+        width: 12px;
+        height: 12px;
+        border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="shape-cyan"></div>
+  <div class="shape-green"></div>
+
+  <marquee behavior="scroll" direction="left" scrollamount="8" style="font-size: 30px; color: #04f5ff; font-weight: bold;">
+    Chào mừng đến với trang web về ngoại hạng anh!
+  </marquee>
+
+  <div style="max-width: 900px; margin: 15px auto;">
+    <video width="100%" controls style="border-radius: 10px;">
+      <source src="video.mp4" type="video/mp4">
+      Trình duyệt của bạn không hỗ trợ thẻ video.
+    </video>
+  </div>
+
+  <div style="text-align: center; margin: 20px 0;">
+    <img src="Ngoaihang.jpg" alt="ảnh ngoại hạng" width="400" style="max-width: 100%; border-radius: 8px;">
+  </div>
+
+  <div class="club-list">
+    <h2>DANH SÁCH CÂU LẠC BỘ Ngoại Hạng Anh 2025/26</h2>
+    <h3><img src="mu.png" alt="Logo Manchester united"> Manchester united</h3>
+    <h3><img src="liver.png" alt="Logo Liverpool"> Liverpool</h3>
+    <h3><img src="Chel.png" alt="Logo chelsea"> Chelsea</h3>
+    <h3><img src="Mancity.png" alt="Logo Mancity"> Manchester city</h3>
+    <h3><img src="Villa.png" alt="Logo Villa"> Aston Villa</h3>
+    <h3><img src="Tot.png" alt="Logo Tot"> Tottenham</h3>
+    <h3><img src="Ars.png" alt="Logo Ars"> Arsenal</h3>
+    <h3><img src="Bou.png" alt="Logo Bou"> Bournemouth</h3>
+    <h3><img src="Bri.png" alt="Logo Bri"> Brighton & Hove Albion</h3>
+    <h3><img src="Sun.png" alt="Logo sun"> Sunderland</h3>
+    <h3><img src="Bur.png" alt="Logo Burnley"> Burnley</h3>
+    <h3><img src="Lee.png" alt="Logo Leeds"> Leeds united</h3>
+    <h3><img src="West.png" alt="Logo West ham"> West ham</h3>
+    <h3><img src="Wol.png" alt="Logo Wolves"> Wolves</h3>
+    <h3><img src="Cry.png" alt="Logo Crystal Palace"> Crystal Palace</h3>
+    <h3><img src="Not.png" alt="Logo Nottingham Forest"> Nottingham Forest</h3>
+    <h3><img src="Ful.png" alt="Logo Fulham"> Fulham</h3>
+    <h3><img src="New.png" alt="Logo Newcastle United"> Newcastle United</h3>
+    <h3><img src="Bre.png" alt="Logo Brentford"> Brentford</h3>
+    <h3><img src="Eve.png" alt="Logo Everton"> Everton</h3>
+  </div>
+
+  <div class="bxh-container">
+    <div class="bxh-header">
+        <h2>Bảng Xếp Hạng Ngoại Hạng Anh 2025/2026</h2>
+        <p>Top 10 Đội Dẫn Đầu Chung Cuộc (38 Vòng Đấu)</p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Hạng</th>
+                <th style="text-align: left; padding-left: 15px;">Câu Lạc Bộ</th>
+                <th>Trận</th>
+                <th>Thắng</th>
+                <th>Hòa</th>
+                <th>Thua</th>
+                <th>BT</th>
+                <th>BB</th>
+                <th>HS</th>
+                <th>Điểm</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="ucl">
+                <td>1</td>
+                <td class="team-name"><img src="Ars.png" class="team-logo" alt="Arsenal"><span>Arsenal (Vô địch)</span></td>
+                <td>38</td><td>26</td><td>7</td><td>5</td><td>71</td><td>27</td><td>+44</td><td class="points">85</td>
+            </tr>
+            <tr class="ucl">
+                <td>2</td>
+                <td class="team-name"><img src="Mancity.png" class="team-logo" alt="Man City"><span>Manchester City</span></td>
+                <td>38</td><td>23</td><td>9</td><td>6</td><td>77</td><td>35</td><td>+42</td><td class="points">78</td>
+            </tr>
+            <tr class="ucl">
+                <td>3</td>
+                <td class="team-name"><img src="mu.png" class="team-logo" alt="Man Utd"><span>Manchester United</span></td>
+                <td>38</td><td>20</td><td>11</td><td>7</td><td>69</td><td>50</td><td>+19</td><td class="points">71</td>
+            </tr>
+            <tr class="ucl">
+                <td>4</td>
+                <td class="team-name"><img src="Villa.png" class="team-logo" alt="Aston Villa"><span>Aston Villa</span></td>
+                <td>38</td><td>19</td><td>8</td><td>11</td><td>56</td><td>49</td><td>+7</td><td class="points">65</td>
+            </tr>
+            <tr class="ucl">
+                <td>5</td>
+                <td class="team-name"><img src="liver.png" class="team-logo" alt="Liverpool"><span>Liverpool</span></td>
+                <td>38</td><td>17</td><td>9</td><td>12</td><td>63</td><td>53</td><td>+10</td><td class="points">60</td>
+            </tr>
+            <tr class="uel">
+                <td>6</td>
+                <td class="team-name"><img src="Bou.png" class="team-logo" alt="Bournemouth"><span>Bournemouth</span></td>
+                <td>38</td><td>13</td><td>18</td><td>7</td><td>58</td><td>54</td><td>+4</td><td class="points">57</td>
+            </tr>
+            <tr class="uel">
+                <td>7</td>
+                <td class="team-name"><img src="Sun.png" class="team-logo" alt="Sunderland"><span>Sunderland</span></td>
+                <td>38</td><td>14</td><td>12</td><td>12</td><td>42</td><td>48</td><td>-6</td><td class="points">54</td>
+            </tr>
+            <tr class="uecl">
+                <td>8</td>
+                <td class="team-name"><img src="Bri.png" class="team-logo" alt="Brighton"><span>Brighton & Hove Albion</span></td>
+                <td>38</td><td>14</td><td>11</td><td>13</td><td>52</td><td>46</td><td>+6</td><td class="points">53</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td class="team-name"><img src="Bre.png" class="team-logo" alt="Brentford"><span>Brentford</span></td>
+                <td>38</td><td>14</td><td>11</td><td>13</td><td>55</td><td>52</td><td>+3</td><td class="points">53</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td class="team-name"><img src="Chel.png" class="team-logo" alt="Chelsea"><span>Chelsea</span></td>
+                <td>38</td><td>14</td><td>10</td><td>14</td><td>58</td><td>52</td><td>+6</td><td class="points">52</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="legend">
+        <div class="legend-item"><div class="box" style="background:#1a73e8;"></div> Vòng bảng Champions League</div>
+        <div class="legend-item"><div class="box" style="background:#ff6d00;"></div> Vòng bảng Europa League</div>
+        <div class="legend-item"><div class="box" style="background:#00bfa5;"></div> Vòng loại Conference League</div>
+    </div>
+  </div>
+  <a href="http://localhost:8158/T%C3%A0i5.html">Thốnh kê ngoại hạng anh mùa 25/26</a>
+<div style="position:fixed;right:10px;bottom:10px;background:#fff;padding:6px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.15);font:11px sans-serif;z-index:999;text-align:center">
+  <div style="font-size:10px;color:#555;margin-bottom:4px">Mọi chi tiết liên hệ:</div>
+  <a href="tel:0862790507" style="display:block;padding:4px 8px;background:#16a34a;color:#fff;text-decoration:none;border-radius:4px">📞 0900.000.000</a>
+  <a href="https://www.facebook.com/share/19ybuNKQgn/" target="_blank" style="display:block;margin-top:4px;padding:4px 8px;background:#1877f2;color:#fff;text-decoration:none;border-radius:4px">📘 Facebook</a>
+</div>
+
+
+
+
+</body>
+</html>
